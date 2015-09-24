@@ -65,3 +65,10 @@ Same type:
 10: {'': 56, 'false': 145175}, 
 11: {'': 56, 'false': 145175}, 
 12: {'': 56, 'false': 145175},
+
+
+212 ,226, 227
+kind of id, or timestamp
+
+529
+month
